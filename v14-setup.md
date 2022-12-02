@@ -25,6 +25,13 @@ And then run `docker-compose up -d`
 
 # Local (Windows, Linux, MacOS)
 
+*(Need nodejs v18)*
+```
+npm i
+
+node index.js
+```
+
 # Replit
 
 # Glitch
