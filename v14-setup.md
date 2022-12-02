@@ -5,6 +5,7 @@
 
 ## Compose
 
+Make a file called `docker-compose.yml`
 ```yml
 services:
   serversmp_bot:
@@ -16,7 +17,7 @@ services:
     volumes:
       - /docker/bot/settings:/app/settings
 ```
-`docker-compose up -d`
+And then run `docker-compose up -d`
 
 # Local (Windows, Linux, MacOS)
 
