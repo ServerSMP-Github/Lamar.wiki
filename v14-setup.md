@@ -2,6 +2,7 @@
 
 ## CLI
 `docker pull ghcr.io/serversmp-github/bot:v14`
+
 `docker run --name="bot-v14" -p=3000:3000 -v=/docker/bot/settings:/app/settings ghcr.io/serversmp-github/bot:v14`
 
 ## Compose
