@@ -16,7 +16,7 @@ services:
     volumes:
       - /docker/bot/settings:/app/settings
 ```
-and run `docker-compose up -d`
+`docker-compose up -d`
 
 # Local (Windows, Linux, MacOS)
 
@@ -24,4 +24,4 @@ and run `docker-compose up -d`
 
 # Glitch
 
-Heroku
+# Heroku
