@@ -1,6 +1,7 @@
 # Docker
 
 ## CLI
+
 ```cmd
 docker pull ghcr.io/serversmp-github/bot:v14
 
@@ -33,10 +34,13 @@ node index.js
 ```
 
 # Replit
+
 maybe il make wiki for this
 
 # Glitch
+
 maybe il make wiki for this
 
 # Heroku
+
 maybe il make wiki for this
