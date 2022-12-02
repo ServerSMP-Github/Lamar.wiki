@@ -6,7 +6,7 @@
 ## Compose
 
 Make a file called `docker-compose.yml`
-```yml
+```docker-compose.yml
 services:
   serversmp_bot:
     container_name: bot-v14
