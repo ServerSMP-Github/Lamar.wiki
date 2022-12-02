@@ -33,7 +33,10 @@ node index.js
 ```
 
 # Replit
+maybe il make wiki for this
 
 # Glitch
+maybe il make wiki for this
 
 # Heroku
+maybe il make wiki for this
