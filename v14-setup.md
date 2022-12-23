@@ -1,5 +1,7 @@
 # Docker
 
+*Note: The built in lavalink server does not work*
+
 ## CLI
 
 ```cmd
